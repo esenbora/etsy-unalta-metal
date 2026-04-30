@@ -1,0 +1,21 @@
+{
+  "mockup": {
+    "x": 120,
+    "y": 100,
+    "width": 640,
+    "height": 880
+  },
+  "keepPhotoIndexes": [],
+  "keepPhotoCount": 6,
+  "operaPath": "C:/path/to/your/browser.exe",
+  "cdpPort": 9337,
+  "userDataDir": "",
+  "niche": "metal-wall-art",
+  "activeProductType": "wallart",
+  "brand": {
+    "name": "Unalta Metal Wall Art",
+    "primary": "#0f172a",
+    "accent": "#f59e0b",
+    "logoUrl": ""
+  }
+}
